@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Buck Corporation — Bold, fearless web & mobile app development for Doctors, E-Commerce, Restaurants & EdTech. We charge in where others retreat." />
+  <meta name="keywords"
+    content="web development, mobile app development, doctor app, ecommerce website, restaurant app, edtech platform, digital agency, Buck Corporation" />
+  <meta property="og:title" content="Buck Corporation — Wildly Good Digital Solutions" />
+  <meta property="og:description"
+    content="Bold web & mobile app development for Healthcare, E-Commerce, Restaurants & EdTech. We charge in, build fast, and deliver results." />
+  <title>Buck Corporation — Wildly Good Digital Solutions</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Particle Canvas Background -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- ========================= NAVBAR ========================= -->
+  <nav class="navbar" id="navbar">
+    <a href="#home" class="nav-logo" aria-label="Buck Corporation Home">
+      <img src="assets/images/logo.png" alt="Buck Corporation Logo" />
+      <div class="brand-name">
+        <span class="brand-buck">Buck Corp.</span>
+        <span class="brand-corp">Digital Agency</span>
+      </div>
+    </a>
+    <div class="nav-links" id="nav-links">
+      <a href="#services">Services</a>
+      <a href="#industries">Industries</a>
+      <a href="#process">Process</a>
+      <a href="#portfolio">Portfolio</a>
+
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="nav-cta">🦡 Let's Go Wild</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ========================= HERO ========================= -->
+  <section id="home" class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="dot"></span>
+        We Charge In Where Others Retreat
+      </div>
+      <div class="hero-tagline">⚡ Wildly Good Digital Solutions ⚡</div>
+      <h1>
+        We Build Bold Digital<br />
+        Products That<br />
+        <span class="highlight">Grow</span> <span class="highlight-green">Your Business</span>
+      </h1>
+      <p>
+        Buck Corporation delivers fearless web & mobile app development for doctors, e-commerce stores, restaurants, and
+        ed-tech coaching businesses. No retreat. No surrender. Just results.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">
+          🦡 Start Your Adventure
+        </a>
+        <a href="#portfolio" class="btn-secondary">
+          📂 See Our Work
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-number">50+</div>
+          <div class="stat-label">Projects Delivered</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">4</div>
+          <div class="stat-label">Industries Served</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">98%</div>
+          <div class="stat-label">Client Satisfaction</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">3x</div>
+          <div class="stat-label">Avg. Revenue Growth</div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator" aria-hidden="true">
+      <span>Scroll Down</span>
+      <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+      </svg>
+    </div>
+  </section>
+
+  <!-- ========================= SERVICES ========================= -->
+  <section id="services">
+    <div class="section-wrapper">
+      <div class="centered reveal">
+        <span class="section-tag">What We Do</span>
+        <h2 class="section-title">Our Core <span>Services</span></h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">Like Buck, we tackle every challenge head-on. Premium digital solutions crafted with
+          fearless precision for your business growth.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card reveal">
+          <img src="assets/images/doctor_service.png" alt="Web Development" class="service-img" />
+          <div class="service-body">
+            <div class="service-icon">🌐</div>
+            <h3>Web Development</h3>
+            <p>Custom, blazing-fast websites and web apps built with modern technologies. SEO-optimized, mobile-first,
+              and conversion-focused — no compromises.</p>
+            <div class="service-tags">
+              <span class="service-tag">React.js</span>
+              <span class="service-tag">Next.js</span>
+              <span class="service-tag">Node.js</span>
+              <span class="service-tag">UI/UX Design</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card reveal">
+          <img src="assets/images/ecommerce_service.png" alt="Mobile App Development" class="service-img" />
+          <div class="service-body">
+            <div class="service-icon">📱</div>
+            <h3>Mobile App Development</h3>
+            <p>Native and cross-platform mobile apps for iOS & Android. Beautiful UX, smooth performance, and real-time
+              features your customers won't stop using.</p>
+            <div class="service-tags">
+              <span class="service-tag">Flutter</span>
+              <span class="service-tag">React Native</span>
+              <span class="service-tag">iOS & Android</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card reveal">
+          <img src="assets/images/restaurant_service.png" alt="E-Commerce Solutions" class="service-img" />
+          <div class="service-body">
+            <div class="service-icon">🛒</div>
+            <h3>E-Commerce Solutions</h3>
+            <p>Powerful online stores with secure payment gateways, inventory management, and product pages that turn
+              every visitor into a buyer.</p>
+            <div class="service-tags">
+              <span class="service-tag">WooCommerce</span>
+              <span class="service-tag">Shopify</span>
+              <span class="service-tag">Custom Store</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card reveal">
+          <img src="assets/images/edtech_service.png" alt="EdTech Platforms" class="service-img" />
+          <div class="service-body">
+            <div class="service-icon">🎓</div>
+            <h3>EdTech Platforms</h3>
+            <p>Custom LMS, live class portals, and coaching platforms with video streaming, quiz engines, student
+              dashboards, and automated payment collection.</p>
+            <div class="service-tags">
+              <span class="service-tag">LMS</span>
+              <span class="service-tag">Video Classes</span>
+              <span class="service-tag">Student Portal</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= INDUSTRIES ========================= -->
+  <section id="industries">
+    <div class="section-wrapper">
+      <div class="centered reveal">
+        <span class="section-tag">Who We Serve</span>
+        <h2 class="section-title">Industries We <span>Charge Into</span></h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">Buck never backs down from a challenge. We've conquered 4 high-growth industries
+          with battle-tested digital solutions.</p>
+      </div>
+      <div class="industries-grid">
+
+        <div class="industry-card reveal">
+          <div class="industry-icon">🏥</div>
+          <div class="industry-content">
+            <h3>Healthcare & Doctor Clinics</h3>
+            <p>Digitize your clinic with smart appointment booking, patient management, telemedicine, prescription
+              tracking, and secure health record portals that patients love.</p>
+            <div class="industry-benefits">
+              <div class="industry-benefit">Online Appointment Booking System</div>
+              <div class="industry-benefit">Patient Health Record Portal</div>
+              <div class="industry-benefit">Telemedicine & Video Consultation</div>
+              <div class="industry-benefit">Prescription & Billing Management</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="industry-card reveal">
+          <div class="industry-icon">🛍️</div>
+          <div class="industry-content">
+            <h3>E-Commerce Businesses</h3>
+            <p>Launch and scale your online store with high-converting product pages, smooth checkout flows, inventory
+              management, and analytics dashboards built to sell.</p>
+            <div class="industry-benefits">
+              <div class="industry-benefit">Custom Product Catalog & Store</div>
+              <div class="industry-benefit">Secure Payment Gateway Integration</div>
+              <div class="industry-benefit">Order & Inventory Management</div>
+              <div class="industry-benefit">Customer Reviews & Loyalty System</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="industry-card reveal">
+          <div class="industry-icon">🍽️</div>
+          <div class="industry-content">
+            <h3>Restaurants & Food Businesses</h3>
+            <p>Supercharge your restaurant revenue with digital menus, online ordering, table reservations, real-time
+              delivery tracking, and customer loyalty programs.</p>
+            <div class="industry-benefits">
+              <div class="industry-benefit">Digital Menu & Online Ordering</div>
+              <div class="industry-benefit">Table Reservation System</div>
+              <div class="industry-benefit">Real-Time Delivery Tracking App</div>
+              <div class="industry-benefit">Loyalty Rewards & Offer Management</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="industry-card reveal">
+          <div class="industry-icon">📚</div>
+          <div class="industry-content">
+            <h3>EdTech & Coaching Centers</h3>
+            <p>Scale your coaching institute online with custom LMS platforms, live video classes, exam engines, and
+              automated fee collection — all in one powerful platform.</p>
+            <div class="industry-benefits">
+              <div class="industry-benefit">Custom Learning Management System</div>
+              <div class="industry-benefit">Live Class & Video Content Platform</div>
+              <div class="industry-benefit">Online Exam & Quiz Engine</div>
+              <div class="industry-benefit">Student Progress Tracking Dashboard</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= PROCESS ========================= -->
+  <section id="process">
+    <div class="section-wrapper">
+      <div class="centered reveal">
+        <span class="section-tag">How We Work</span>
+        <h2 class="section-title">Buck's <span>Battle Plan</span></h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">Every great adventure needs a plan. Here's our 5-step strategy that takes you from
+          idea to a live, revenue-generating product.</p>
+      </div>
+      <div class="process-steps">
+        <div class="step-card reveal">
+          <div class="step-num">01</div>
+          <h3>Scout & Strategize</h3>
+          <p>We deeply understand your business, goals, and users to craft the perfect digital strategy — no guesswork.
+          </p>
+        </div>
+        <div class="step-card reveal">
+          <div class="step-num">02</div>
+          <h3>Design the Map</h3>
+          <p>Beautiful wireframes and prototypes — designed for engagement, conversion, and brand impact.</p>
+        </div>
+        <div class="step-card reveal">
+          <div class="step-num">03</div>
+          <h3>Charge & Build</h3>
+          <p>Clean, scalable code with modern tech stacks. We build for performance, speed, and long-term growth.</p>
+        </div>
+        <div class="step-card reveal">
+          <div class="step-num">04</div>
+          <h3>Test the Terrain</h3>
+          <p>Rigorous QA across devices and browsers. We crush every bug before your users ever see them.</p>
+        </div>
+        <div class="step-card reveal">
+          <div class="step-num">05</div>
+          <h3>Launch & Conquer</h3>
+          <p>We deploy your product and provide ongoing support, updates, and priority help to keep you winning.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= TECHNOLOGIES ========================= -->
+  <section id="technologies">
+    <div class="section-wrapper">
+      <div class="centered reveal">
+        <span class="section-tag">Our Arsenal</span>
+        <h2 class="section-title">Technologies We <span>Master</span></h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">Like Buck's trusty knife, we wield the sharpest tools in the industry to build your
+          digital product.</p>
+      </div>
+      <div class="tech-marquee-wrapper">
+        <div class="tech-marquee" id="tech-marquee">
+          <div class="tech-pill"><span>⚛️</span> React.js</div>
+          <div class="tech-pill"><span>▲</span> Next.js</div>
+          <div class="tech-pill"><span>💙</span> Flutter</div>
+          <div class="tech-pill"><span>🟢</span> Node.js</div>
+          <div class="tech-pill"><span>🐘</span> PostgreSQL</div>
+          <div class="tech-pill"><span>🍃</span> MongoDB</div>
+          <div class="tech-pill"><span>🔥</span> Firebase</div>
+          <div class="tech-pill"><span>☁️</span> AWS</div>
+          <div class="tech-pill"><span>🐳</span> Docker</div>
+          <div class="tech-pill"><span>🎨</span> Figma</div>
+          <div class="tech-pill"><span>🛒</span> Shopify</div>
+          <div class="tech-pill"><span>🌐</span> WordPress</div>
+          <div class="tech-pill"><span>📱</span> React Native</div>
+          <div class="tech-pill"><span>🔷</span> TypeScript</div>
+          <div class="tech-pill"><span>🐍</span> Python</div>
+          <div class="tech-pill"><span>📊</span> Stripe API</div>
+          <!-- Duplicate for infinite scroll -->
+          <div class="tech-pill"><span>⚛️</span> React.js</div>
+          <div class="tech-pill"><span>▲</span> Next.js</div>
+          <div class="tech-pill"><span>💙</span> Flutter</div>
+          <div class="tech-pill"><span>🟢</span> Node.js</div>
+          <div class="tech-pill"><span>🐘</span> PostgreSQL</div>
+          <div class="tech-pill"><span>🍃</span> MongoDB</div>
+          <div class="tech-pill"><span>🔥</span> Firebase</div>
+          <div class="tech-pill"><span>☁️</span> AWS</div>
+          <div class="tech-pill"><span>🐳</span> Docker</div>
+          <div class="tech-pill"><span>🎨</span> Figma</div>
+          <div class="tech-pill"><span>🛒</span> Shopify</div>
+          <div class="tech-pill"><span>🌐</span> WordPress</div>
+          <div class="tech-pill"><span>📱</span> React Native</div>
+          <div class="tech-pill"><span>🔷</span> TypeScript</div>
+          <div class="tech-pill"><span>🐍</span> Python</div>
+          <div class="tech-pill"><span>📊</span> Stripe API</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= PORTFOLIO ========================= -->
+  <section id="portfolio">
+    <div class="section-wrapper">
+      <div class="centered reveal">
+        <span class="section-tag">Our Conquests</span>
+        <h2 class="section-title">Featured <span>Projects</span></h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">Every project is a new territory conquered. Here's a glimpse of the digital
+          experiences Buck Corporation has built.</p>
+      </div>
+      <div class="portfolio-grid">
+
+        <div class="portfolio-item reveal">
+          <img src="assets/images/doctor_service.png" alt="MediCare Doctor Platform" class="portfolio-img" />
+          <div class="portfolio-overlay">
+            <span class="badge">Healthcare</span>
+            <h3>MediCare — Doctor Appointment Platform</h3>
+            <p>Full-stack web & mobile app with telemedicine, patient records, and real-time booking</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item reveal">
+          <img src="assets/images/ecommerce_service.png" alt="ShopZen E-Commerce" class="portfolio-img" />
+          <div class="portfolio-overlay">
+            <span class="badge">E-Commerce</span>
+            <h3>ShopZen — Fashion E-Commerce Store</h3>
+            <p>Multi-vendor store with AI recommendations and custom checkout flow</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item reveal">
+          <img src="assets/images/restaurant_service.png" alt="FoodFlash Restaurant App" class="portfolio-img" />
+          <div class="portfolio-overlay">
+            <span class="badge">Restaurant</span>
+            <h3>FoodFlash — Delivery & Ordering App</h3>
+            <p>Real-time order management, digital menu, and loyalty rewards system</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item reveal">
+          <img src="assets/images/edtech_service.png" alt="LearnFlow EdTech Platform" class="portfolio-img" />
+          <div class="portfolio-overlay">
+            <span class="badge">EdTech</span>
+            <h3>LearnFlow — Online Coaching Platform</h3>
+            <p>LMS with live classes, quiz engine, student tracking, and payments</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= WHY US ========================= -->
+  <section id="why-us">
+    <div class="section-wrapper">
+      <div class="why-us-grid">
+        <div class="why-us-visual reveal">
+          <img src="assets/images/hero_bg.png" alt="Buck Corporation — Why Choose Us" />
+          <div class="why-floating-badge">
+            <span class="badge-icon">⭐</span>
+            <div>
+              <div class="badge-text">Top Rated Agency</div>
+              <div class="badge-sub">5.0 / 5 on all platforms</div>
+            </div>
+          </div>
+          <div class="why-floating-badge">
+            <span class="badge-icon">⚡</span>
+            <div>
+              <div class="badge-text">On-Time Delivery</div>
+              <div class="badge-sub">Every single project</div>
+            </div>
+          </div>
+        </div>
+        <div class="reveal">
+          <span class="section-tag">Why Buck Corp.</span>
+          <h2 class="section-title" style="margin-bottom:0.5rem;">We Don't Just Build.<br /><span>We Charge
+              Forward</span></h2>
+          <div class="section-divider"></div>
+          <div class="why-us-features">
+            <div class="feature-item">
+              <div class="feature-icon">🎯</div>
+              <div class="feature-text">
+                <h4>Industry-Specific Expertise</h4>
+                <p>Like Buck mastering the dinosaur world, we deeply understand your industry — healthcare, retail,
+                  food, or education — before writing a single line of code.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">⚡</div>
+              <div class="feature-text">
+                <h4>Fast & Fearless Delivery</h4>
+                <p>We follow agile methodology with weekly updates and transparent timelines. Your project is always on
+                  time. Always on budget. No excuses.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">📈</div>
+              <div class="feature-text">
+                <h4>Results-Obsessed Design</h4>
+                <p>Beautiful design is just the beginning. We optimize every pixel and flow for maximum user engagement
+                  and real business revenue — not just pretty mockups.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">🛡️</div>
+              <div class="feature-text">
+                <h4>Post-Launch Protection</h4>
+                <p>We guard your product long after launch. Get dedicated support, bug fixes, and update plans to keep
+                  your business running at full charge.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= TESTIMONIALS ========================= -->
+  <section id="testimonials">
+    <div class="section-wrapper">
+      <div class="centered reveal">
+        <span class="section-tag">Client Love</span>
+        <h2 class="section-title">What Our <span>Clients Say</span></h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">Real results from real clients. Here's what business owners say about going on the
+          adventure with Buck Corporation.</p>
+      </div>
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <div class="quote-icon">"</div>
+          <p>Buck Corporation built our clinic's appointment booking system from scratch. Patient bookings went up by
+            200% in the first month. The app is flawless and our patients absolutely love it!</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">DR</div>
+            <div class="author-info">
+              <div class="name">Dr. Rahim Chowdhury</div>
+              <div class="role">General Physician, Dhaka Medical Center</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <div class="quote-icon">"</div>
+          <p>Our online store was built by Buck Corp and we 3X'd our revenue in just 3 months! The mobile app they made
+            for our customers is absolutely stunning. Best investment I've made.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">NS</div>
+            <div class="author-info">
+              <div class="name">Nusrat Sultana</div>
+              <div class="role">Founder, StyleNest Fashion Store</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <div class="quote-icon">"</div>
+          <p>The food ordering app they built handles 500+ orders daily without a single hitch. Our table reservation
+            system also reduced no-shows by 40%. These guys are truly fearless coders!</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">RK</div>
+            <div class="author-info">
+              <div class="name">Rahim Khan</div>
+              <div class="role">Owner, Spice Garden Restaurant</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <div class="quote-icon">"</div>
+          <p>Moving our coaching center online felt scary but Buck Corp made it seamless. Our LMS handles 2000+ students
+            daily — payments, live classes, quizzes. Everything just works like magic!</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">TH</div>
+            <div class="author-info">
+              <div class="name">Tahmina Hossain</div>
+              <div class="role">Director, BrightPath Coaching Center</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <div class="quote-icon">"</div>
+          <p>Our website now ranks on page 1 of Google for our main keywords. We're getting 3–5 new high-ticket patients
+            weekly from organic search alone. The ROI has been absolutely incredible.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">MA</div>
+            <div class="author-info">
+              <div class="name">Dr. Mehedi Alam</div>
+              <div class="role">Specialist, Alam Dental Clinic</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <div class="quote-icon">"</div>
+          <p>After two failed attempts with other developers, Buck Corp delivered exactly what I envisioned — on time
+            and within budget. My e-commerce store is now my full-time income. Life-changing!</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">SB</div>
+            <div class="author-info">
+              <div class="name">Sumaiya Begum</div>
+              <div class="role">Founder, GlowCraft Beauty Shop</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========================= FAQ ========================= -->
+  <section id="faq">
+    <div class="section-wrapper">
+      <div class="centered reveal">
+        <span class="section-tag">FAQs</span>
+        <h2 class="section-title">Your Questions, <span>Answered</span></h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">Buck never hides from a tough question. If you don't see yours here, just contact us
+          directly.</p>
+      </div>
+      <div class="faq-list reveal">
+
+        <div class="faq-item">
+          <div class="faq-question">
+            How long does it take to build a website or app?
+            <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+            </svg>
+          </div>
+          <div class="faq-answer">It depends on the complexity. A business website typically takes 2–3 weeks. A custom
+            web or mobile app usually takes 6–12 weeks. We'll give you an exact timeline after our free discovery call —
+            no guesswork.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            Do you provide ongoing support after launch?
+            <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+            </svg>
+          </div>
+          <div class="faq-answer">Buck never abandons the mission! Every project includes a free support period (1–6
+            months depending on plan). After that, we offer monthly maintenance packages to keep your product updated,
+            secure, and running at peak performance.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            Can you build both a website and a mobile app for my business?
+            <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+            </svg>
+          </div>
+          <div class="faq-answer">Absolutely! We specialize in full digital ecosystems — a website, an admin panel, and
+            a mobile app (iOS & Android) that all work together seamlessly. Most clients go for the full Conqueror
+            package.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            Do you work with businesses outside Bangladesh?
+            <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+            </svg>
+          </div>
+          <div class="faq-answer">Just like Buck explores new worlds, we work with clients globally! USA, UK, Canada,
+            UAE, Europe — we've conquered them all. We use Zoom, Slack, and Notion for seamless remote collaboration.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            What's your payment structure?
+            <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+            </svg>
+          </div>
+          <div class="faq-answer">Simple milestone-based payments: 30% upfront to start, 40% at the midpoint (design +
+            core features complete), and the final 30% on delivery. We accept bank transfer, PayPal, and bKash.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            Will I own the source code after the project?
+            <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+            </svg>
+          </div>
+          <div class="faq-answer">100% yes — and Buck never breaks his word. Upon final payment, you receive complete
+            ownership of all source code, design files, and assets. Your product is fully yours to run, scale, and
+            conquer with.</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= CONTACT ========================= -->
+  <section id="contact">
+    <div class="section-wrapper">
+      <div class="contact-grid">
+        <div class="reveal">
+          <span class="section-tag">Start the Adventure</span>
+          <h2 class="section-title">Ready to <span>Charge Forward?</span></h2>
+          <div class="section-divider"></div>
+          <p style="font-size:0.95rem; color:var(--clr-muted); line-height:1.8; margin-bottom:2rem;">Tell Buck about
+            your project and we'll charge right back within 24 hours with a free consultation and no-fluff quote. The
+            only bad move is not starting.</p>
+          <div class="contact-details">
+            <div class="contact-detail">
+              <div class="contact-detail-icon">📧</div>
+              <div class="contact-detail-text">
+                <div class="label">Email Us</div>
+                <div class="value">hello@buckcorporation.dev</div>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon">📞</div>
+              <div class="contact-detail-text">
+                <div class="label">Call / WhatsApp</div>
+                <div class="value">+880 1700-000000</div>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon">📍</div>
+              <div class="contact-detail-text">
+                <div class="label">Base Camp</div>
+                <div class="value">Dhaka, Bangladesh (Remote Worldwide)</div>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon">⚡</div>
+              <div class="contact-detail-text">
+                <div class="label">Response Time</div>
+                <div class="value">Within 24 hours — guaranteed</div>
+              </div>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook" title="Facebook">📘</a>
+            <a href="#" class="social-link" aria-label="LinkedIn" title="LinkedIn">💼</a>
+            <a href="#" class="social-link" aria-label="Instagram" title="Instagram">📸</a>
+            <a href="#" class="social-link" aria-label="WhatsApp" title="WhatsApp">💬</a>
+            <a href="#" class="social-link" aria-label="GitHub" title="GitHub">🐙</a>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <form class="contact-form" id="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="e.g. John Doe" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="john@example.com" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone / WhatsApp</label>
+                <input type="tel" id="phone" placeholder="+880 1700-000000" />
+              </div>
+              <div class="form-group">
+                <label for="industry">Your Industry</label>
+                <select id="industry">
+                  <option value="">Select Industry</option>
+                  <option value="healthcare">Healthcare / Doctor Clinic</option>
+                  <option value="ecommerce">E-Commerce Business</option>
+                  <option value="restaurant">Restaurant / Food Business</option>
+                  <option value="edtech">EdTech / Coaching Center</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="service">Service Needed</label>
+              <select id="service">
+                <option value="">Select Service</option>
+                <option value="website">Business Website</option>
+                <option value="webapp">Web Application</option>
+                <option value="mobileapp">Mobile App (iOS & Android)</option>
+                <option value="ecommerce">E-Commerce Store</option>
+                <option value="lms">LMS / EdTech Platform</option>
+                <option value="full">Full Digital Suite (Web + App)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="budget">Estimated Budget</label>
+              <select id="budget">
+                <option value="">Select Budget Range</option>
+                <option value="500">$500 – $1,000</option>
+                <option value="1500">$1,000 – $3,000</option>
+                <option value="5000">$3,000 – $8,000</option>
+                <option value="custom">$8,000+ (Enterprise)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Project Details</label>
+              <textarea id="message"
+                placeholder="Tell Buck about your project — what you want to build, your target users, and any specific features you need. The bolder the vision, the better!"
+                required></textarea>
+            </div>
+            <button type="submit" class="form-submit" id="form-submit">
+              🦡 Send My Project Brief
+            </button>
+          </form>
+          <div class="form-success" id="form-success">
+            <div class="success-icon">🎉</div>
+            <h4>Message Sent, Adventurer!</h4>
+            <p>Buck has received your project brief. Our team will charge back within 24 hours for a free consultation.
+              The adventure is about to begin!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= FOOTER ========================= -->
+  <footer id="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <img src="assets/images/logo.png" alt="Buck Corporation Logo" />
+          <div class="name">
+            <span class="buck">Buck Corporation</span>
+            <span class="corp">Digital Agency</span>
+          </div>
+        </div>
+        <p>Bold, fearless web & mobile app development for healthcare, e-commerce, restaurant, and ed-tech businesses.
+          We charge in where others retreat — and we always come back victorious.</p>
+        <div class="social-links" style="margin-top:0;">
+          <a href="#" class="social-link" title="Facebook">📘</a>
+          <a href="#" class="social-link" title="LinkedIn">💼</a>
+          <a href="#" class="social-link" title="Instagram">📸</a>
+          <a href="#" class="social-link" title="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Web Development</a></li>
+          <li><a href="#services">Mobile App Development</a></li>
+          <li><a href="#services">E-Commerce Solutions</a></li>
+          <li><a href="#services">EdTech Platforms</a></li>
+          <li><a href="#services">UI/UX Design</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Industries</h4>
+        <ul>
+          <li><a href="#industries">Healthcare</a></li>
+          <li><a href="#industries">E-Commerce</a></li>
+          <li><a href="#industries">Restaurants</a></li>
+          <li><a href="#industries">EdTech & Coaching</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#process">Our Process</a></li>
+
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="buck-motto">NEVER RETREAT · ALWAYS CHARGE · BUCK CORPORATION</div>
+    <div class="footer-bottom">
+      <p>© 2025 <span class="accent">Buck Corporation</span>. All rights reserved. Built with 🦡 fearless energy.</p>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ========================= CHAT WIDGET ========================= -->
+  <div class="chat-widget" id="chat-widget">
+
+    <!-- Floating toggle button -->
+    <button class="chat-toggle" id="chat-toggle" aria-label="Open chat">
+      <span class="chat-toggle-icon chat-icon-open">
+        <svg width="26" height="26" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+        </svg>
+      </span>
+      <span class="chat-toggle-icon chat-icon-close" style="display:none;">
+        <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </span>
+      <span class="chat-badge" id="chat-badge">1</span>
+    </button>
+
+    <!-- Chat panel -->
+    <div class="chat-panel" id="chat-panel">
+
+      <!-- Header -->
+      <div class="chat-header">
+        <div class="chat-header-avatar">🦡</div>
+        <div class="chat-header-info">
+          <div class="chat-header-name">Buck Corp. Support</div>
+          <div class="chat-header-status">
+            <span class="chat-status-dot"></span> We reply within 24 hours
+          </div>
+        </div>
+        <button class="chat-close-btn" id="chat-close-btn" aria-label="Close chat">
+          <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Body -->
+      <div class="chat-body">
+
+        <!-- Greeting bubble -->
+        <div class="chat-bubble chat-bubble-in">
+          <div class="bubble-avatar">🦡</div>
+          <div class="bubble-content">
+            <p>Hey there! 👋 Ready to charge forward on your project?</p>
+            <p style="margin-top:6px;">Pick the fastest way to reach us, or send a message below!</p>
+            <span class="bubble-time">Just now</span>
+          </div>
+        </div>
+
+        <!-- Quick actions -->
+        <div class="chat-quick-actions">
+          <a href="https://wa.me/8801700000000?text=Hi%20Buck%20Corporation%2C%20I%27m%20interested%20in%20your%20services!"
+            target="_blank" rel="noopener" class="quick-action whatsapp">
+            <span class="qa-icon">💬</span>
+            <div class="qa-text">
+              <span class="qa-label">WhatsApp</span>
+              <span class="qa-sub">Chat instantly</span>
+            </div>
+            <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="mailto:hello@buckcorporation.dev?subject=Project%20Inquiry" class="quick-action email">
+            <span class="qa-icon">📧</span>
+            <div class="qa-text">
+              <span class="qa-label">Email Us</span>
+              <span class="qa-sub">hello@buckcorporation.dev</span>
+            </div>
+            <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="tel:+8801700000000" class="quick-action phone">
+            <span class="qa-icon">📞</span>
+            <div class="qa-text">
+              <span class="qa-label">Call Us</span>
+              <span class="qa-sub">+880 1700-000000</span>
+            </div>
+            <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Or divider -->
+        <div class="chat-divider"><span>or send a message</span></div>
+
+        <!-- Reply bubble area -->
+        <div class="chat-replies" id="chat-replies"></div>
+
+      </div>
+
+      <!-- Footer / Input -->
+      <div class="chat-footer">
+        <div class="chat-input-row" id="chat-input-row">
+          <textarea class="chat-input" id="chat-input" placeholder="Type your message…" rows="1"></textarea>
+          <button class="chat-send-btn" id="chat-send-btn" aria-label="Send message">
+            <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+            </svg>
+          </button>
+        </div>
+        <div class="chat-sent-msg" id="chat-sent-msg" style="display:none;">
+          <span>✅ Message sent! We'll reply within 24 hours.</span>
+        </div>
+        <p class="chat-powered">Powered by <strong>Buck Corp.</strong> 🦡</p>
+      </div>
+
+    </div>
+  </div><!-- end chat-widget -->
+
+  <script src="main.js"></script>
+</body>
+
+
+</html>
